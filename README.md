@@ -27,7 +27,7 @@
 | **[canvas-sync](https://github.com/chndn004/canvas-sync)** | Real-time collaborative whiteboard: Yjs CRDTs, custom Canvas 2D engine, Cloudflare Durable Objects, works offline | 🚧 Active |
 | **[angular-mfe-store](https://github.com/chndn004/angular-mfe-store)** | Angular micro-frontends composed at runtime: Module Federation 2, Rspack, Nx 24, signals, Playwright · [Demo](https://chndn004.github.io/angular-mfe-store/) | ✅ Live |
 | **[Rowscape](https://github.com/chndn004/rowscape)** | Data grid for React and Angular on one headless engine: 100k+ rows, sorting, filtering, grouping, editing, fully keyboard accessible · [React demo](https://chndn004.github.io/rowscape/) · [Angular demo](https://chndn004.github.io/rowscape/angular/) · [npm](https://www.npmjs.com/package/@chandan-labs/grid-react) | ✅ v0.1 |
-| **AI Document Assistant** | Streaming chat UI for Q&A over documents, built with Next.js and the Claude API | 🗓 Planned |
+| **[docpilot](https://github.com/chndn004/docpilot)** | Ask questions about PDFs and docs, get answers with exact, clickable citations: Next.js 16, Claude Citations, prompt caching, streaming | 🚧 Deploy pending |
 
 ### Tech I work with
 
