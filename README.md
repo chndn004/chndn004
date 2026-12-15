@@ -23,7 +23,7 @@
 
 | Project | What it is | Status |
 | ------- | ---------- | ------ |
-| **Design System** | Accessible, token-driven component library published to npm, with Storybook docs | 🚧 In progress |
+| **[Design System](https://github.com/chndn004/ui)** | Accessible, token-driven React component library: zero-runtime styling, light/dark themes, axe-tested · [Docs](https://chndn004.github.io/ui) | 🚧 Active |
 | **Collaborative Whiteboard** | Real-time multiplayer canvas with CRDT sync and offline support | 🗓 Planned |
 | **Micro-Frontend Platform** | Shell + independently deployed apps using Module Federation in an Nx monorepo | 🗓 Planned |
 | **Virtual Data Grid** | Headless, framework-agnostic grid that handles 100k+ rows | 🗓 Planned |
