@@ -25,7 +25,7 @@
 | ------- | ---------- | ------ |
 | **[Design System](https://github.com/chndn004/ui)** | Accessible, token-driven React component library: zero-runtime styling, light/dark themes, axe-tested · [Docs](https://chndn004.github.io/ui) · [npm](https://www.npmjs.com/package/@chndn004/ui) | ✅ v0.1 |
 | **[canvas-sync](https://github.com/chndn004/canvas-sync)** | Real-time collaborative whiteboard: Yjs CRDTs, custom Canvas 2D engine, Cloudflare Durable Objects, works offline | 🚧 Active |
-| **Micro-Frontend Platform** | Shell + independently deployed apps using Module Federation in an Nx monorepo | 🗓 Planned |
+| **[angular-mfe-store](https://github.com/chndn004/angular-mfe-store)** | Angular micro-frontends composed at runtime: Module Federation 2, Rspack, Nx 24, signals, Playwright · [Demo](https://chndn004.github.io/angular-mfe-store/) | ✅ Live |
 | **Virtual Data Grid** | Headless, framework-agnostic grid that handles 100k+ rows | 🗓 Planned |
 | **AI Document Assistant** | Streaming chat UI for Q&A over documents, built with Next.js and the Claude API | 🗓 Planned |
 
