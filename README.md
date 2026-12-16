@@ -51,9 +51,6 @@ Angular and TypeScript at enterprise depth. Designed the frontend architecture f
 
 <img align="right" src="https://img.shields.io/badge/11%2F2012_%E2%80%93_09%2F2013-Kolkata-64748b?style=flat-square" alt="11/2012 – 09/2013, Kolkata"/>
 
-**Web Application Developer**<br/><em>Hamara Future Services Pvt. Ltd.</em>
-
-- Website maintenance, PSD to HTML conversion and reporting.
 
 ## EDUCATION
 
